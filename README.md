@@ -1,27 +1,35 @@
-Online Shopping Cart Management System Using Java Collection Framework
+# Online Shopping Cart Management System
 
-Project developed using Java.
+## Project Description
+A Java-based Online Shopping Cart Management System developed using the Java Collection Framework.
 
-Technologies:
-Java, HashMap, ArrayList, HashSet.
+## Technologies Used
+- Java
+- HashMap
+- TreeMap
+- Scanner
 
-Features:
+## Features
 1. View Products
 2. Add Products to Cart
 3. Search Products
 4. Update Quantity
-5. Remove Products
+5. Remove Products from Cart
 6. View Cart
 7. Calculate Total Cost
+8. Add New Products
 
-Team Members:
-H. Ganesh
-G. Himakar
-G. Siddhu
-G. Ravi Sankar
+## Team Members
+- H. Ganesh
+- G. Himakar
+- G. Siddhu
+- G. Ravi Sankar
 
-Project Guide: Mrs. Ch Srilakshmi
+## Project Guide
+Mrs. Ch Srilakshmi
 
-College: Narsimha Reddy Engineering College
+## College
+Narsimha Reddy Engineering College
 
-Academic Year: 2026-2027
+## Academic Year
+2026–2027
